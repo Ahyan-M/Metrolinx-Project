@@ -1,0 +1,8 @@
+route_short_name,line_efficiency_score,consistent_trip_pct,duration_stddev_min,trip_count,recommendation
+BR,24.3,4.9,27.28,1384,Lowest efficiency: review schedule stabilization and frequency
+KI,43.6,23.6,26.98,2979,High duration variability: consider schedule adjustments
+ST,57.1,64.2,9.2,1568,Low consistency vs line median: tighten trip duration patterns
+LW,62.9,35.3,23.11,4360,Low consistency vs line median: tighten trip duration patterns
+RH,70.0,100.0,1.0,279,Low frequency: evaluate peak-hour service increases
+MI,71.4,100.0,1.5,620,Low frequency: evaluate peak-hour service increases
+LE,76.4,94.7,4.44,3917,Within normal range

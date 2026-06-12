@@ -1,0 +1,15 @@
+route_short_name,period,trips
+BR,Off-Peak,965
+BR,Peak,779
+KI,Off-Peak,1889
+KI,Peak,1697
+LE,Off-Peak,2432
+LE,Peak,2197
+LW,Off-Peak,2858
+LW,Peak,2519
+MI,Off-Peak,62
+MI,Peak,589
+RH,Off-Peak,62
+RH,Peak,279
+ST,Off-Peak,942
+ST,Peak,789

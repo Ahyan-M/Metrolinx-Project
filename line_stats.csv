@@ -1,0 +1,8 @@
+route_short_name,trip_count,avg_duration_min,duration_stddev_min,min_duration_min,max_duration_min,consistent_trip_pct
+BR,1384,77.05,27.28,31.0,118.0,4.9
+KI,2979,56.8,26.98,10.0,113.0,23.6
+LW,4360,73.51,23.11,8.0,149.0,35.3
+ST,1568,58.79,9.2,41.0,73.0,64.2
+LE,3917,61.79,4.44,18.0,64.0,94.7
+MI,620,61.5,1.5,60.0,63.0,100.0
+RH,279,64.89,1.0,64.0,66.0,100.0
